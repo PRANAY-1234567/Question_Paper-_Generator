@@ -9,6 +9,7 @@ import glob
 import time
 from utils.pdf_generator import create_pdf
 
+
 app = Flask(__name__)
 app.secret_key = "secretkey"
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'
